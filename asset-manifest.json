@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/launch-countdown-timer-main/static/css/main.5c18b0b2.css",
+    "main.js": "/launch-countdown-timer-main/static/js/main.1d9f1790.js",
+    "static/js/453.950f18cc.chunk.js": "/launch-countdown-timer-main/static/js/453.950f18cc.chunk.js",
+    "static/media/bg-stars.svg": "/launch-countdown-timer-main/static/media/bg-stars.166881a1c03d6b1239f5dc4250bf85ad.svg",
+    "static/media/icon-instagram.svg": "/launch-countdown-timer-main/static/media/icon-instagram.b94ff26a97e94b0abe8b977ee578df8a.svg",
+    "static/media/icon-pinterest.svg": "/launch-countdown-timer-main/static/media/icon-pinterest.ea0db8e7cb2520eeee512b34e03d9bd0.svg",
+    "index.html": "/launch-countdown-timer-main/index.html",
+    "static/media/pattern-hills.svg": "/launch-countdown-timer-main/static/media/pattern-hills.815d688fd937623063b5c111be9fc999.svg",
+    "static/media/icon-facebook.svg": "/launch-countdown-timer-main/static/media/icon-facebook.a9208377508aef178a3de0fe0249cff5.svg",
+    "main.5c18b0b2.css.map": "/launch-countdown-timer-main/static/css/main.5c18b0b2.css.map",
+    "main.1d9f1790.js.map": "/launch-countdown-timer-main/static/js/main.1d9f1790.js.map",
+    "453.950f18cc.chunk.js.map": "/launch-countdown-timer-main/static/js/453.950f18cc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5c18b0b2.css",
+    "static/js/main.1d9f1790.js"
+  ]
+}
